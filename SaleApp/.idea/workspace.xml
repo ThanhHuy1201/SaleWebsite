@@ -5,20 +5,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="faed74dd-eba9-4361-a3d1-8afc82d560f6" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/eapp/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/eapp/templates/admin/admin.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/SaleApp.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/SaleApp.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eapp/static/js/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eapp/templates/cart.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eapp/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/eapp/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/eapp/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/eapp/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/eapp/admin.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/eapp/dao.py" beforeDir="false" afterPath="$PROJECT_DIR$/eapp/dao.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/eapp/index.py" beforeDir="false" afterPath="$PROJECT_DIR$/eapp/index.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/eapp/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/eapp/models.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/eapp/templates/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/eapp/templates/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/eapp/templates/layout/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/eapp/templates/layout/base.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/eapp/templates/layout/header.html" beforeDir="false" afterPath="$PROJECT_DIR$/eapp/templates/layout/header.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/eapp/templates/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/eapp/templates/login.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../Website/templates/index.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Website/templates/index.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/eapp/templates/register.html" beforeDir="false" afterPath="$PROJECT_DIR$/eapp/templates/register.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,8 +27,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Python Script" />
         <option value="HTML File" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -44,19 +43,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;Python.dao.executor&quot;: &quot;Run&quot;,
-    &quot;Python.index.executor&quot;: &quot;Run&quot;,
-    &quot;Python.models.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/SaleWebsite/SaleApp&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "Python.dao.executor": "Run",
+    "Python.index.executor": "Run",
+    "Python.models.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "D:/SaleWebsite/SaleApp",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="Python.index">
     <configuration name="dao" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="SaleApp" />
